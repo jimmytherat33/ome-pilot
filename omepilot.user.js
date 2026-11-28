@@ -2307,9 +2307,9 @@
         badge.href = OMEPILOT_GITHUB_URL;
         badge.target = '_blank';
         badge.rel = 'noopener';
-        badge.title = 'OmePilot on GitHub — made by sosonics20-commits';
+        badge.title = 'OmePilot on GitHub — made by jimmytherat33';
         badge.style.cssText = 'position:fixed;top:10px;left:10px;z-index:999997;display:flex;align-items:center;gap:7px;padding:4px 12px 4px 4px;background:rgba(15,15,15,.82);border:1px solid #ff5e00;border-radius:22px;color:#eee;font-family:Arial,sans-serif;text-decoration:none;box-shadow:0 3px 12px rgba(0,0,0,.45);transition:transform .15s;';
-        badge.innerHTML = '<img src="' + OMEPILOT_AVATAR_URL + '" alt="OmePilot" style="width:30px;height:30px;border-radius:50%;object-fit:cover;border:1px solid #ff5e00;flex:0 0 auto;display:block;"><span style="font-size:11px;line-height:1.15;"><b style="color:#ff8c42;">OmePilot</b><br><span style="color:#aaa;">made by sosonics20-commits</span></span>';
+        badge.innerHTML = '<img src="' + OMEPILOT_AVATAR_URL + '" alt="OmePilot" style="width:30px;height:30px;border-radius:50%;object-fit:cover;border:1px solid #ff5e00;flex:0 0 auto;display:block;"><span style="font-size:11px;line-height:1.15;"><b style="color:#ff8c42;">OmePilot</b><br><span style="color:#aaa;">made by jimmytherat33</span></span>';
         document.body.appendChild(badge);
 
         badge.addEventListener('mouseenter', () => { badge.style.transform = 'scale(1.04)'; });
