@@ -1,0 +1,4 @@
+{
+  "version": "9.0.0",
+  "notes": "OmePilot 9.0.0: author badge (top-left), hardened remote face detection (single-face, higher threshold) for Chromium/Edge, video viewer stage fix, accurate per-clip country tagging."
+}
