@@ -128,7 +128,7 @@ version.json                # Latest version metadata
 
 ## 📄 License
 
-[MIT](LICENSE) © 2026 sosonics20-commits
+[MIT](LICENSE) © 2026 jimmytherat33
 
 ---
 
